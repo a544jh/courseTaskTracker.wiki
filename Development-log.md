@@ -1,1 +1,1 @@
-19.3.2015 Intial documentation
+**19.3.2015** Initial documentation and scaffolds, 2 hours
