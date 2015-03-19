@@ -9,3 +9,6 @@ courseTaskTracker is a web app for tracking tasks in university courses. Users c
 * Attending courses
 * Task progress overview
 * Submitting completed tasks
+
+##Model
+![](https://raw.githubusercontent.com/a544jh/courseTaskTracker/master/doc/model.png)
