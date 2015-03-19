@@ -1,0 +1,1 @@
+courseTaskTracker is a web app for tracking tasks in university courses. Users can create courses and specify task sets to be completed within a deadline. The task progress for each user is visualized in a dashboard-like view.
