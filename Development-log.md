@@ -3,3 +3,5 @@
 **21.3.2015** User sessions, user can join course, tests. 3 hours
 
 **29.3.2015** Setup Travis and Heroku. 1 hour
+
+**5.4.2015** Made it possible to add and edit task sets and their tasks. 3 hours
