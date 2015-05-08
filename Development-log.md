@@ -11,3 +11,5 @@
 **19.4.2015** Added colors to dashboard, refactoring, tests. 2 hours
 
 **23.4.2015** Fixed test and dashboard. 2 hours
+
+**8.5.2015** More tests. 1 hour
